@@ -6,4 +6,3 @@ Virtual reality video game developed for Extended Reality class as part of group
 ## Demo Video
 [Link to demo video](https://youtu.be/9SNo63aoeWA)
 
-See the [wiki](https://stgit.dcs.gla.ac.uk/xri-group-6/escape-room/-/wikis/home) for planning documents such as storyboards and rationale.
